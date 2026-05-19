@@ -1,7 +1,3 @@
-# Nama  : [Nama Mahasiswa]
-# NIM   : [NIM Mahasiswa]
-# Kelas : [Kelas]
-
 from __future__ import annotations
 
 import matplotlib

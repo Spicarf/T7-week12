@@ -1,7 +1,3 @@
-# Nama  : [Nama Mahasiswa]
-# NIM   : [NIM Mahasiswa]
-# Kelas : [Kelas]
-
 import pandas as pd
 
 

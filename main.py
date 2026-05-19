@@ -1,6 +1,6 @@
-# Nama  : [Nama Mahasiswa]
-# NIM   : [NIM Mahasiswa]
-# Kelas : [Kelas]
+# Nama  : Raffi Fatthoni
+# NIM   : F1D02310133
+# Kelas : C
 
 import sys
 import os
